@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー | TripLogger</title>
+<style>
+  :root {
+    --fg: #1a1a1a;
+    --muted: #555;
+    --bg: #ffffff;
+    --accent: #1A73E8;
+    --border: #e5e5e5;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+                 "Yu Gothic", Meiryo, sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: var(--accent);
+    color: white;
+    padding: 32px 24px;
+  }
+  header h1 { margin: 0; font-size: 1.75rem; }
+  header p { margin: 8px 0 0; opacity: 0.9; }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 24px 96px;
+  }
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 2.5em;
+    padding-bottom: 0.4em;
+    border-bottom: 2px solid var(--accent);
+  }
+  h3 { font-size: 1.05rem; margin-top: 1.8em; }
+  p, li { color: var(--fg); }
+  ul { padding-left: 1.5em; }
+  .updated { color: var(--muted); font-size: 0.9rem; }
+  .note {
+    background: #f5f8ff;
+    border-left: 4px solid var(--accent);
+    padding: 12px 16px;
+    margin: 16px 0;
+    border-radius: 4px;
+  }
+  footer {
+    border-top: 1px solid var(--border);
+    margin-top: 48px;
+    padding-top: 16px;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>プライバシーポリシー</h1>
+  <p>TripLogger - 移動ルート記録アプリ</p>
+</header>
+<main>
+  <p class="updated">最終更新日: 2026年5月</p>
+
+  <p>
+    本プライバシーポリシー（以下「本ポリシー」といいます）は、TripLogger（以下「本アプリ」といいます）における、
+    ユーザー（以下「お客様」といいます）の情報の取り扱いについて定めるものです。
+  </p>
+
+  <div class="note">
+    <strong>重要:</strong> 本アプリは、お客様の記録データ（ルート、写真、メモ等）を端末内にのみ保存します。
+    当方を含む第三者のサーバーへ送信することはありません。
+  </div>
+
+  <h2>1. 取得する情報</h2>
+
+  <h3>1.1 位置情報</h3>
+  <p>
+    本アプリは、移動ルートを記録するために、お客様の許可を得たうえで端末の位置情報（GPS）を取得します。
+    取得した位置情報は、ルート記録の目的にのみ使用され、端末内のローカルデータベースに保存されます。
+  </p>
+
+  <h3>1.2 加速度センサー情報</h3>
+  <p>
+    バッテリー消費を抑えるため、加速度センサーから移動状況を判定し、GPSの更新頻度を動的に調整します。
+    加速度センサーの生データは保存されず、外部にも送信されません。
+  </p>
+
+  <h3>1.3 写真情報</h3>
+  <p>
+    お客様がルートに写真を紐づける際、お客様の許可を得たうえで端末のフォトライブラリにアクセスします。
+    選択された写真は本アプリ内（端末内）にコピーされ、ルートと共に保存されます。
+    写真およびそのEXIF位置情報が、当方を含む第三者に送信されることはありません。
+  </p>
+
+  <h3>1.4 広告識別子（IDFA / AAID）</h3>
+  <p>
+    本アプリは、Google AdMob による広告配信を行います。広告配信のため、お客様の許可を得たうえで、
+    広告識別子（iOSではIDFA、AndroidではAAID）が広告ネットワークに送信される場合があります。
+    iOSにおいては、App Tracking Transparency（ATT）の許可ダイアログでお客様の同意がある場合に限られます。
+  </p>
+
+  <h2>2. 情報の利用目的</h2>
+  <ul>
+    <li>移動ルートの記録および表示</li>
+    <li>記録したルートの履歴管理</li>
+    <li>SNS共有用画像の生成（生成された画像はお客様の操作によってのみ共有されます）</li>
+    <li>GPXファイルとしてのエクスポート（お客様の操作によってのみ実行されます）</li>
+    <li>道路種別情報の取得（OpenStreetMap Overpass API への問い合わせのみ）</li>
+    <li>広告の配信および最適化（AdMob）</li>
+    <li>アプリ内課金の処理（App Store / Google Play）</li>
+  </ul>
+
+  <h2>3. 情報の保管場所</h2>
+  <p>
+    本アプリで記録されたすべてのデータ（ルート、写真、メモ、タグ、参加メンバー情報等）は、
+    お客様の端末内にのみ保存されます。当方のサーバーや、当方が管理するクラウドストレージへ送信されることはありません。
+  </p>
+  <p>
+    ただし、プレミアム機能のエクスポート／インポート機能を利用してお客様自身が他端末へデータを移行する場合は、
+    お客様の操作により、お客様の選択した手段（メール、クラウドストレージ等）でデータが端末外に持ち出されます。
+    この場合のデータの取り扱いについては、お客様自身の責任となります。
+  </p>
+
+  <h2>4. 第三者サービスの利用</h2>
+
+  <h3>4.1 OpenStreetMap</h3>
+  <p>
+    地図表示には OpenStreetMap (<a href="https://www.openstreetmap.org/">https://www.openstreetmap.org/</a>) を利用します。
+    地図タイルの取得時に、お客様の端末から OpenStreetMap のサーバーへ通信が行われます。
+  </p>
+
+  <h3>4.2 OSM Overpass API</h3>
+  <p>
+    通過した道路の種別情報の取得に Overpass API (<a href="https://overpass-api.de/">https://overpass-api.de/</a>) を利用します。
+    記録したルートの一部の座標が、Overpass API のサーバーへ送信されます。
+    お客様個人を特定する情報は送信されません。
+  </p>
+
+  <h3>4.3 Google AdMob</h3>
+  <p>
+    無料版では、Google AdMob による広告を表示します。AdMob における情報の取り扱いについては、
+    Google のプライバシーポリシー (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) をご参照ください。
+  </p>
+
+  <h3>4.4 App Store / Google Play</h3>
+  <p>
+    プレミアム機能の購入時には、App Store または Google Play の課金システムを利用します。
+    課金情報の取り扱いについては、各ストアのプライバシーポリシーをご参照ください。
+  </p>
+
+  <h2>5. 端末の権限について</h2>
+  <p>本アプリは以下の権限を要求します。すべて、お客様の明示的な許可があった場合にのみ使用されます。</p>
+  <ul>
+    <li><strong>位置情報（常に許可）:</strong> ルート記録のため。バックグラウンド動作時にも継続して取得します。</li>
+    <li><strong>モーション／アクティビティ認識:</strong> 加速度センサーによる停止判定のため。</li>
+    <li><strong>フォトライブラリ:</strong> ルートに写真を紐づけるため。</li>
+    <li><strong>通知:</strong> バックグラウンド記録中の状態通知のため。</li>
+    <li><strong>トラッキング（iOSのATT）:</strong> 広告のパーソナライズのため。許可しない場合も、アプリは引き続きご利用いただけます。</li>
+  </ul>
+
+  <h2>6. 情報の安全管理</h2>
+  <p>
+    本アプリのデータはすべて端末内に保存されるため、当方からの情報漏えいリスクは原則として存在しません。
+    ただし、お客様自身による端末の管理（画面ロック、紛失対策、定期的なバックアップ等）は、お客様の責任となります。
+  </p>
+
+  <h2>7. お子様のプライバシー</h2>
+  <p>
+    本アプリは、13歳未満（または各国の法令で定める年齢）のお子様を対象としていません。
+    お子様の情報を意図的に収集することはありません。
+  </p>
+
+  <h2>8. 本ポリシーの変更</h2>
+  <p>
+    当方は、必要に応じて本ポリシーを変更することがあります。変更後の本ポリシーは、本ページ上で公開された時点から効力を生じるものとします。
+    重要な変更がある場合は、本アプリ内でお知らせします。
+  </p>
+
+  <h2>9. お問い合わせ</h2>
+  <p>
+    本ポリシーに関するお問い合わせは、本アプリの提供元までご連絡ください。
+  </p>
+
+  <footer>
+    &copy; 2026 TripLogger. All rights reserved.
+  </footer>
+</main>
+</body>
+</html>
