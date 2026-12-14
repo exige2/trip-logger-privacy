@@ -128,7 +128,7 @@
       作成した動画は、お客様の操作によってのみ共有・保存されます）</li>
     <li>ルートに紐づけた動画の再生、およびお客様が選んだ動画の圧縮保存</li>
     <li>GPXファイルとしてのエクスポート（お客様の操作によってのみ実行されます）</li>
-    <li>道路種別情報の取得（OpenStreetMap Overpass API への問い合わせのみ）</li>
+    <li>通過した道路の情報の取得（お客様の操作時に OpenStreetMap Nominatim へ問い合わせます）</li>
     <li>広告の配信および最適化（AdMob）</li>
     <li>アプリ内課金の処理（App Store / Google Play）</li>
   </ul>
@@ -177,11 +177,12 @@
     取得した標高タイルは、通信量を抑えるため端末内に保存（キャッシュ）されます。
   </p>
 
-  <h3>4.3 OSM Overpass API</h3>
+  <h3>4.3 OpenStreetMap Nominatim</h3>
   <p>
-    通過した道路の種別情報の取得に Overpass API (<a href="https://overpass-api.de/">https://overpass-api.de/</a>) を利用します。
-    記録したルートの一部の座標が、Overpass API のサーバーへ送信されます。
-    お客様個人を特定する情報は送信されません。
+    通過した国道・都道府県道・高速道路などの種別・路線番号・名前の取得に、
+    Nominatim (<a href="https://nominatim.openstreetmap.org/">https://nominatim.openstreetmap.org/</a>) を利用します。
+    お客様がルート詳細画面で「道路情報を取得」を操作した場合に限り、記録したルート上の地点（約500mごと）の座標が
+    Nominatim のサーバーへ送信されます。お客様個人を特定する情報は送信されません。
   </p>
 
   <h3>4.4 Google AdMob</h3>
